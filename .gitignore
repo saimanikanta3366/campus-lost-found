@@ -1,0 +1,7 @@
+node_modules/
+**/node_modules/
+.env
+**/.env
+.postman/
+.DS_Store
+postman/globals/

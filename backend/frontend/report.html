@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report Item | Campus Lost & Found</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./js/report.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Report an Item</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="student-dashboard.html">Dashboard</a>
+        </nav>
+    </header>
+
+    <main class="auth-container">
+        <h2>Lost or Found Item</h2>
+        <p>Enter the details of the item.</p>
+
+        <form id="reportForm">
+
+            <label for="name">Item Name</label>
+            <input type="text" id="name" placeholder="Example: Black Wallet" required>
+
+            <label for="category">Category</label>
+            <select id="category" required>
+                <option value="">Select Category</option>
+                <option value="Electronics">Electronics</option>
+                <option value="Personal Belongings">Personal Belongings</option>
+                <option value="Books">Books</option>
+                <option value="Documents">Documents</option>
+                <option value="Clothing">Clothing</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <label for="description">Description</label>
+            <textarea id="description" rows="4" placeholder="Describe the item..." required></textarea>
+
+            <label for="location">Location</label>
+            <input type="text" id="location" placeholder="Where was it lost or found?" required>
+
+            <label for="date">Date</label>
+            <input type="date" id="date" required>
+
+            <label for="type">Report Type</label>
+            <select id="type" required>
+                <option value="">Select Type</option>
+                <option value="Lost">Lost</option>
+                <option value="Found">Found</option>
+            </select>
+
+            <button type="submit" class="auth-btn">Submit Report</button>
+        </form>
+
+        <p id="message"></p>
+
+    </main>
+
+</body>
+
+</html>
