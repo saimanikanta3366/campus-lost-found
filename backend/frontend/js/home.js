@@ -1,5 +1,5 @@
-const API_URL = "http://localhost:5000/api/items";
-const CLAIM_URL = "http://localhost:5000/api/claims";
+const API_URL = "https://campus-lost-found-8dtm.onrender.com/api/items";
+const CLAIM_URL = "https://campus-lost-found-8dtm.onrender.com/api/claims";
 
 const itemsContainer = document.getElementById("itemsContainer");
 const searchInput = document.getElementById("searchInput");

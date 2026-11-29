@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:5000/api/claims/my-claims";
+const API_URL = "https://campus-lost-found-8dtm.onrender.com/api/claims/my-claims";
 
 const token = localStorage.getItem("token");
 const user = JSON.parse(localStorage.getItem("user") || "null");

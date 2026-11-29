@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:5000/api/items";
+const API_URL = "https://campus-lost-found-8dtm.onrender.com/api/items";
 
 const reportForm = document.getElementById("reportForm");
 const message = document.getElementById("message");
